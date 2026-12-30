@@ -29,7 +29,11 @@ Product source code is distributed there and is intentionally not hosted on GitH
 
 ## Featured Projects
 
-Public projects built here will be listed in this section as they are released.
+### [RepoReady](https://github.com/adellavalli/repoready)
+
+A local-first project auditing CLI that detects exposed secrets, checks repository hygiene, audits documentation, identifies risky files, and generates professional security reports before GitHub publication.
+
+`TypeScript` · `Node.js` · `CLI` · `Security` · [v1.0.0](https://github.com/adellavalli/repoready/releases/tag/v1.0.0)
 
 ## GitHub Activity
 
