@@ -38,3 +38,21 @@ A local-first project auditing CLI that detects exposed secrets, checks reposito
 ## GitHub Activity
 
 ![A.avalli's GitHub stats](https://github-readme-stats.vercel.app/api?username=adellavalli&show_icons=true&theme=transparent&hide_border=true&count_private=false)
+
+## Support My Work
+
+### Support A.avalli
+
+Your support helps me build independent software, AI-powered applications, and developer tools.
+
+| Coin | Network | Address |
+| --- | --- | --- |
+| Bitcoin (BTC) | Bitcoin | `bc1qflk9n7ztvd8hz88jve37gvkwanzmd20g5366mt` |
+| Ethereum (ETH) | Ethereum Mainnet | `0x582D288528181419f7E10BA3A3f5ee6928dD1Fc8` |
+| BNB (BNB) | BNB Smart Chain (BEP20) | `0x582D288528181419f7E10BA3A3f5ee6928dD1Fc8` |
+| TRON (TRX) | TRON | `TSaSP8LMkP3nEHQe4cDazEGE1R1XkCdDQJ` |
+| Solana (SOL) | Solana | `14Wko1Dx95Ki4TvXbwHq5JWMXx4FyTmkx8ufWtNvijqW` |
+
+**Network safety:** choose the network that matches the coin. Sending a different asset or using the wrong network can permanently lose your funds. Ethereum and BNB share one address, but only native ETH on Ethereum Mainnet and native BNB on BNB Smart Chain (BEP20) are supported at that address. Each address supports only the native coin listed in the table.
+
+[Open the crypto donation page](https://adellavalli.github.io/adellavalli/support.html) for a QR code and one-tap copy for each coin.
